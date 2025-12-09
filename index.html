@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+  <!-- Simple favicon (uses the included SVG). Added extra tags for broader support. -->
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <!-- Safari pinned tab / mask icon -->
+  <link rel="mask-icon" href="icon.svg" color="#f1c40f">
+  <!-- Apple touch icon (for iOS home screen) -->
+  <link rel="apple-touch-icon" href="icon.svg">
+  <!-- Theme color for mobile browsers -->
+  <meta name="theme-color" content="#f1c40f">
+  <!-- Fallback data URI (SVG) for environments that prefer data URLs -->
+  <link rel="icon" href='data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5" fill="%23f1c40f"/></svg>' type="image/svg+xml">
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/weather-icons/2.0.10/css/weather-icons.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/weather-icons/2.0.10/css/weather-icons-wind.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="page">
+      <h1 class="title">Weather App</h1>
+
+      <div class="search-section">
+        <input type="text" class="input" placeholder="Enter city name" />
+        <button class="search-btn">Search</button>
+      </div>
+
+      <div class="error"><p>Invalid city name</p></div>
+
+      <div class="card weather">
+        <div class="main-info">
+          <div class="temp-block">
+            <h1 class="temp">--°</h1>
+            <p class="description">---</p>
+            <p class="city small">---</p>
+          </div>
+
+          <div class="icon-block">
+            <i class="wi wi-day-sunny big-icon"></i>
+          </div>
+        </div>
+
+        <div class="info-row">
+          <div class="info-box">
+            <i class="wi wi-thermometer"></i>
+            <div>
+              <p class="feels">--°</p>
+              <span>Feels like</span>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <i class="wi wi-strong-wind"></i>
+            <div>
+              <p class="wind">-- m/s</p>
+              <span>Wind</span>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <i class="wi wi-humidity"></i>
+            <div>
+              <p class="humidity">--%</p>
+              <span>Humidity</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
